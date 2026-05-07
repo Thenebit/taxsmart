@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body { @apply font-display bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100; -webkit-font-smoothing:antialiased; }
+}
+@layer components {
+  .btn-primary { @apply flex items-center gap-2 px-5 py-2.5 bg-primary text-white rounded-lg text-sm font-bold hover:bg-blue-700 active:bg-blue-800 transition-all shadow-md shadow-primary/20 disabled:opacity-60 disabled:cursor-not-allowed; }
+  .btn-secondary { @apply flex items-center gap-2 px-5 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all disabled:opacity-60; }
+  .btn-ghost { @apply flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors; }
+  .btn-danger { @apply flex items-center gap-2 px-5 py-2.5 bg-red-600 text-white rounded-lg text-sm font-bold hover:bg-red-700 transition-all disabled:opacity-60; }
+  .card { @apply bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm; }
+  .card-hover { @apply card hover:shadow-md hover:border-primary/20 transition-all duration-200 cursor-pointer; }
+  .input-field { @apply w-full px-4 py-2.5 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all; }
+  .label { @apply block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-1.5; }
+  .badge { @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold; }
+  .badge-success { @apply badge bg-green-50 dark:bg-green-500/10 text-green-700 dark:text-green-400; }
+  .badge-warning { @apply badge bg-amber-50 dark:bg-amber-500/10 text-amber-700 dark:text-amber-400; }
+  .badge-danger  { @apply badge bg-red-50 dark:bg-red-500/10 text-red-700 dark:text-red-400; }
+  .badge-info    { @apply badge bg-blue-50 dark:bg-blue-500/10 text-blue-700 dark:text-blue-400; }
+  .badge-primary { @apply badge bg-primary/10 text-primary; }
+  .badge-neutral { @apply badge bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300; }
+  .tab-btn { @apply px-4 py-2.5 text-sm font-semibold rounded-lg transition-colors whitespace-nowrap; }
+  .tab-btn.active { @apply bg-primary text-white; }
+  .tab-btn:not(.active) { @apply text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800; }
+  .table-header { @apply px-4 py-3 text-left text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider; }
+  .table-cell   { @apply px-4 py-3 text-sm text-slate-700 dark:text-slate-300; }
+  .page-title   { @apply text-2xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight; }
+  .page-subtitle { @apply text-sm text-slate-500 dark:text-slate-400 mt-1; }
+  .modal-overlay { @apply fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm animate-fade-in; }
+  .modal-content { @apply bg-white dark:bg-slate-900 rounded-2xl shadow-2xl w-full max-h-[90vh] overflow-y-auto animate-slide-up; }
+  .step-dot { @apply w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold border-2 transition-all; }
+  .step-dot.completed { @apply bg-primary border-primary text-white; }
+  .step-dot.active    { @apply border-primary text-primary; }
+  .step-dot.pending   { @apply border-slate-300 dark:border-slate-600 text-slate-400; }
+}
+::-webkit-scrollbar { width:6px; height:6px; }
+::-webkit-scrollbar-track { background:transparent; }
+::-webkit-scrollbar-thumb { background:#cbd5e1; border-radius:3px; }
+.dark ::-webkit-scrollbar-thumb { background:#334155; }
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes slideUp { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+.animate-fade-in { animation:fadeIn .3s ease-out; }
+.animate-slide-up { animation:slideUp .3s ease-out; }

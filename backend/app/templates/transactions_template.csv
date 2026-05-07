@@ -1,0 +1,4 @@
+date,description,amount,type,category,vat_applicable,notes
+2026-01-15,Sales Revenue - Retail,15600.00,income,Sales,true,Monthly retail sales
+2026-01-14,Office Rent Payment,4200.00,expense,Rent,false,January 2026 rent
+2026-01-13,Consultant Fee - ABC Ltd,8500.00,expense,Professional Fees,true,Q4 consultancy
